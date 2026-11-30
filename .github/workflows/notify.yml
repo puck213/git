@@ -1,0 +1,28 @@
+name: Discord 알림
+
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v6
+
+      - name: Python 3.12 설정
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: 필요한 라이브러리 설치
+        run: python -m pip install -r requirements.txt
+
+      - name: 저장된 결과 Discord로 전송
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python discord_bot.py --send

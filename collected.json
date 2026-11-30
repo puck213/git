@@ -1,0 +1,40 @@
+{
+  "source_id": "kbo",
+  "title": "KBO 최근 경기 결과",
+  "source_name": "한국어 위키백과",
+  "source_url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88",
+  "license": "CC BY-SA 4.0",
+  "collected_at": "2026-11-30T15:35:09Z",
+  "items": [
+    {
+      "title": "kt wiz 1 : 12 삼성 라이온즈",
+      "detail": "2026-11-08 한국시리즈 5차전 · 승리 팀: 삼성 라이온즈 · 구장: 대구삼성라이온즈파크",
+      "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88#5차전",
+      "date_kst": "2026-11-08"
+    },
+    {
+      "title": "kt wiz 5 : 10 삼성 라이온즈",
+      "detail": "2026-11-07 한국시리즈 4차전 · 승리 팀: 삼성 라이온즈 · 구장: 대구삼성라이온즈파크",
+      "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88#4차전",
+      "date_kst": "2026-11-07"
+    },
+    {
+      "title": "kt wiz 1 : 5 삼성 라이온즈",
+      "detail": "2026-11-06 한국시리즈 3차전 · 승리 팀: 삼성 라이온즈 · 구장: 대구삼성라이온즈파크",
+      "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88#3차전",
+      "date_kst": "2026-11-06"
+    },
+    {
+      "title": "삼성 라이온즈 3 : 2 kt wiz",
+      "detail": "2026-11-04 한국시리즈 2차전 · 승리 팀: 삼성 라이온즈 · 구장: 수원케이티위즈파크",
+      "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88#2차전",
+      "date_kst": "2026-11-04"
+    },
+    {
+      "title": "삼성 라이온즈 7 : 8 kt wiz",
+      "detail": "2026-11-03 한국시리즈 1차전 · 승리 팀: kt wiz · 구장: 수원케이티위즈파크",
+      "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88#1차전",
+      "date_kst": "2026-11-03"
+    }
+  ]
+}
